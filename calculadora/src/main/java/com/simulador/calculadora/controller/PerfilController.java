@@ -8,6 +8,6 @@ public class PerfilController {
 
     @GetMapping("/perfil")
     public String perfil() {
-        return "perfil";
+        return "forward:/cliente.html";
     }
 }

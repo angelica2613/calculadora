@@ -8,11 +8,11 @@ public class HomeController {
 
     @GetMapping("/")
     public String inicio() {
-        return "dashboard";
+        return "forward:/index.html";
     }
 
     @GetMapping("/dashboard")
     public String dashboard() {
-        return "dashboard";
+        return "forward:/cliente.html";
     }
 }

@@ -8,11 +8,11 @@ public class AuthController {
 
     @GetMapping("/login")
     public String login() {
-        return "login";
+        return "forward:/login.html";
     }
 
     @GetMapping("/registro")
     public String registro() {
-        return "registro";
+        return "forward:/login.html";
     }
 }
